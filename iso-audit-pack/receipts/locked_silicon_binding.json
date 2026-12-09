@@ -1,0 +1,19 @@
+{
+  "repository": "bespokeontology/as-uveitis-kolmogorov-concordance",
+  "release_tag": "v1.0.1-iso-kolmogorov-dumitrescu",
+  "document_control_id": "QMS-UVEITIS-AS-BRIDGE-002",
+  "source_receipt": "concordance_as_uveitis_mc32.json",
+  "source_receipt_sha256": "e1c017c37f1835de6cf1835394864055e4aed9b5507b7ac720296f9f48d8f7b4",
+  "campaign_a_conditions": 20,
+  "campaign_a_trajectories": 660,
+  "campaign_b_dataset": "GSE178833",
+  "campaign_b_cells": 12304,
+  "k562_erap1_ko_mi50_kurtosis": 53.11936505,
+  "k562_erap1_ko_p150a_kurtosis": 35.00410472,
+  "anti_tnf_plus_mtx_ocular_cvar96": 0.8207,
+  "anti_tnf_alone_ocular_cvar96": 0.7421,
+  "selective_jak1_ocular_cvar96": 0.7635,
+  "dual_il17af_ocular_cvar96": 0.8089,
+  "bayesian_tdm_cells": 24,
+  "cloud_spend_usd": 0.0
+}

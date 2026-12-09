@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg4)"/>
+  <g id="header">
+    <rect x="0" y="0" width="1200" height="84" fill="#0f172a"/>
+    <rect x="0" y="84" width="1200" height="5" fill="#16a34a"/>
+    <text x="32" y="37" fill="#ffffff" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700">Figure 4. Arm B Switch Hierarchy, IL-17F Escape Rescue Tails &amp; 3-Silicon Calibration Ledger</text>
+    <text x="32" y="64" fill="#cbd5e1" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">Ocular Arc STATE CVaR₀.₉₆ + Axial k562 KO Anchors (IL17F/IL17A/STAT3/IL23R/ERAP1) + GSE178833 HLA-B27+ Lineage Stratification</text>
+  </g>
+  <g id="panel_left">
+    <rect x="28" y="106" width="560" height="596" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="48" y="136" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700">A. Arm B Ocular Switch Hierarchy &amp; IL-17F Escape Gap</text>
+    <text x="48" y="156" fill="#475569" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">GSE178833 TPU v6e-1 Mean Arc STATE CVaR₀.₉₆ Across 4 HLA-B27+ Strata</text>
+    <text x="48" y="201.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700">Dual IL-17A+F (Bimekizumab)</text>
+    <rect x="48" y="208.0" width="307.4" height="20" rx="4" fill="#16a34a"/>
+    <text x="363.4" y="222.0" fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="11">0.8089 (IL17A -0.906, IL17F -0.906)</text>
+    <text x="48" y="259.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700">Selective JAK1 (Upadacitinib)</text>
+    <rect x="48" y="266.0" width="290.1" height="20" rx="4" fill="#2563eb"/>
+    <text x="346.1" y="280.0" fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="11">0.7635 (+24.69% vs Tofa · 2.76x AS)</text>
+    <text x="48" y="317.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700">Topical Steroid (Dex Rescue)</text>
+    <rect x="48" y="324.0" width="280.4" height="20" rx="4" fill="#d97706"/>
+    <text x="336.4" y="338.0" fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="11">0.7379 (Local only · 0 axial · IOP!)</text>
+    <text x="48" y="375.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700">IL-17A-Only (Secukinumab)</text>
+    <rect x="48" y="382.0" width="233.7" height="20" rx="4" fill="#dc2626"/>
+    <text x="289.7" y="396.0" fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="11">0.6149 (84.62% IL17F escape (-24%))</text>
+    <text x="48" y="433.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700">Pan-JAK (Tofacitinib)</text>
+    <rect x="48" y="440.0" width="232.7" height="20" rx="4" fill="#ea580c"/>
+    <text x="288.7" y="454.0" fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="11">0.6123 (Attenuated CXCL10/STAT1)</text>
+    <rect x="48" y="488" width="520" height="196" rx="10" fill="#fef2f2" stroke="#f87171" stroke-width="1.6"/>
+    <text x="66" y="514" fill="#7f1d1d" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700">Campaign A Axial k562 KO Anchors Supporting Switch Hierarchy</text>
+    <text x="66" y="538" fill="#1e293b" font-family="DejaVu Sans Mono, monospace" font-size="11.5">k562_IL17A_ko: 0.5274 | k562_IL17F_ko: 0.5008 (non-redundant!)</text>
+    <text x="66" y="560" fill="#1e293b" font-family="DejaVu Sans Mono, monospace" font-size="11.5">k562_STAT3_ko: 0.4895 | k562_IL23R_ko: 0.4891</text>
+    <text x="66" y="582" fill="#1e293b" font-family="DejaVu Sans Mono, monospace" font-size="11.5">k562_ERAP1_ko: 0.4867 | k562_VDR_ko:   0.3822</text>
+    <text x="66" y="604" fill="#1e293b" font-family="DejaVu Sans Mono, monospace" font-size="11.5">k562_JAK1_ko:  0.3582 | k562_TNF_ko:   0.1747 | IL4R_ko: 0.1656</text>
+    <text x="66" y="634" fill="#991b1b" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">Clinical Hierarchy: Q1 mAb TNF -> Q1 Upadacitinib / Bimekizumab</text>
+    <text x="66" y="656" fill="#7f1d1d" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5">Avoid Etanercept (Q2) &amp; IL-17A-Only (Q2: 84.62% IL17F escape) for uveitis.</text>
+  </g>
+  <g id="panel_right">
+    <rect x="612" y="106" width="560" height="596" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="632" y="136" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="700">B. GSE178833 HLA-B27+ Lineage Shift &amp; 3-Silicon Lock</text>
+    <text x="632" y="156" fill="#475569" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">12,304 Aqueous Humor Cells (9,268 B27+ / 2,456 B27- / 580 CTRL)</text>
+    <line x1="876" y1="184" x2="876" y2="410" stroke="#334155" stroke-width="1.5"/>
+    <text x="632" y="207.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">pDC (B27+ enriched)</text>
+    <rect x="876.0" y="194.0" width="180.2" height="16" rx="3" fill="#7c3aed"/>
+    <text x="1064.2" y="206.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">0.50% vs 0.04% (+3.60 log2FC)</text>
+    <text x="632" y="242.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">cDC (DC1/DC2/matDC)</text>
+    <rect x="876.0" y="229.0" width="67.4" height="16" rx="3" fill="#0f766e"/>
+    <text x="951.4" y="241.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">13.06% vs 5.13% (+1.35 log2FC)</text>
+    <text x="632" y="277.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">Mono-TI (Myeloid)</text>
+    <rect x="876.0" y="264.0" width="23.2" height="16" rx="3" fill="#0284c7"/>
+    <text x="907.2" y="276.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">8.25% vs 5.99% (+0.46 log2FC)</text>
+    <text x="632" y="312.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">CD4+ T-Cell</text>
+    <rect x="876.0" y="299.0" width="20.6" height="16" rx="3" fill="#2563eb"/>
+    <text x="904.6" y="311.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">35.77% vs 26.87% (+0.41 log2FC)</text>
+    <text x="632" y="347.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">DC3 (matDC)</text>
+    <rect x="848.8" y="334.0" width="27.2" height="16" rx="3" fill="#d97706"/>
+    <text x="884.0" y="346.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">0.47% vs 0.69% (-0.54 log2FC)</text>
+    <text x="632" y="382.0" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">CD8+ T-Cell</text>
+    <rect x="805.7" y="369.0" width="70.3" height="16" rx="3" fill="#dc2626"/>
+    <text x="884.0" y="381.0" fill="#334155" font-family="DejaVu Sans Mono, monospace" font-size="10.5">8.34% vs 22.11% (-1.41 log2FC)</text>
+    <rect x="632" y="432" width="520" height="252" rx="10" fill="#0f172a"/>
+    <text x="892" y="462" text-anchor="middle" fill="#38bdf8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700">MULTI-SILICON 100% BF16 TRIAD REPRODUCIBILITY LEDGER</text>
+    <text x="654" y="492" fill="#e2e8f0" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• 2x Blackhole P150A (HiFi4) vs 5x MI50:  r = 0.98336</text>
+    <text x="654" y="516" fill="#e2e8f0" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• 2x Blackhole P150A (HiFi4) vs TPU v6e: r = 0.98140</text>
+    <text x="654" y="540" fill="#e2e8f0" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• 5x AMD MI50 (gfx906) vs TPU v6e:       r = 0.98171</text>
+    <text x="654" y="568" fill="#86efac" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• GSE178833 Arc STATE TPU v6e-1: 4 strata (28 runs), 1,156.77 tok/s</text>
+    <text x="654" y="592" fill="#86efac" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• Pure C++17 -Wall -Wextra -Werror | 0 .py | 0 PCIe AER</text>
+    <text x="654" y="616" fill="#fde047" font-family="DejaVu Sans Mono, monospace" font-size="11.5">• Strict Zero-PII Firewall: 0/0 hits across ELF/SVG/PNG/PDF</text>
+    <text x="892" y="656" text-anchor="middle" fill="#94a3b8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5">Independent verification across Tensix, gfx906, and Trillium v6e MXU</text>
+  </g>
+  <text x="28" y="734" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5">bespoke ontology (the kitchen) · Apache-2.0 · QMS-UVEITIS-AS-BRIDGE-002 · Zero-PII Public Vector Plate 4/4</text>
+</svg>
