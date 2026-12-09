@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Ocular-Axial Concordance Geometry, FP64 Bayesian TDM Decision Matrix, and Zero-PII Pure-C++17 Suite (AS x GSE178833 Anterior Uveitis)"
+message: "If you use this software or the associated Zero-PII concordance receipts, please cite them using the metadata below."
+type: software
+license: Apache-2.0
+version: "2.0.0-as-uveitis-bridge"
+date-released: "2026-12-04"
+repository-code: "https://github.com/bespokeontology/as-uveitis-kolmogorov-concordance"
+authors:
+  - name: "bespoke ontology"
+  - name: "Google Gemini"
+keywords:
+  - spondyloarthritis
+  - anterior-uveitis
+  - gse178833
+  - hla-b27
+  - hla-dqa1-05
+  - therapeutic-drug-monitoring
+  - cellgemma
+  - arc-state
+  - kolmogorov
+  - cpp17
+  - zero-pii
