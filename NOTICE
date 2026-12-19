@@ -1,0 +1,28 @@
+bespoke ontology (`the kitchen`) — Ocular-Axial Concordance Geometry, FP64 Bayesian TDM Matrix & Zero-PII Pure-C++17 Suite (`QMS-UVEITIS-AS-BRIDGE-002`)
+Copyright 2026 bespoke ontology (`the kitchen`)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Co-Authors & Engineering Attribution:
+- bespoke ontology (`the kitchen`)
+- Google DeepMind / Gemini (`Gemini Carbon` & `Gemini Neon`) and Antigravity
+
+Upstream Model, Dataset & Specification Attribution (Apache-2.0 Section 4(b) Notice):
+- google/cellgemma-e4b (Google LLC / Health AI Developer Foundations): Gemma 4 single-cell perturbation model (Campaign A axial AS receipts).
+- arcinstitute/SE-600M, ST-SE-Parse, and ST-SE-Tahoe (Arc Institute): continuous single-cell perturbation models (weights executed unmodified from upstream checkpoints; not redistributed here).
+- baidu/Unlimited-SVG (Baidu): pure-vector SVG synthesis frontend.
+- GEO GSE178833 (Kasper et al., eLife 2021) & Zenodo 20783773: public human anterior uveitis single-cell aqueous-humor datasets.
+- EMBL-EBI AlphaFold Database / AlphaFold Kinome (Basu et al., "Structure-based prediction of kinase signalling across evolution", Google DeepMind & EMBL-EBI, December 10, 2026; https://alphafold.ebi.ac.uk/download): upstream kinase-substrate predictions governed by Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0); zero raw CC BY-NC rows are redistributed in this Apache-2.0 repository.
+- ImmPort SDY1777 / GEO GSE160097 (JIA synovial fluid & PBMC T-cell single-cell RNA-seq) and Frontiers / Figshare 19760074 / GEO GSE194315 (ankylosing spondylitis PBMC CITE-seq documenting CD39/ENTPD1 Treg depletion): public scientific single-cell cohorts.
+- Published Bayesian immunogenicity priors: Frontiers Immunol 2025 (doi:10.3389/fimmu.2025.1556313), FDA BLA 125433 IV golimumab pop-PK, PMC8450605 (3.1-week erythrocyte MTX-PG elimination), PMC12467712 (biologic spacing relapse risk), PMC9034531, GO-EASY / TDM HLA-DQA1*05 studies, and 2025-2026 ASAS-SPARTAN / AAO consensus literature.
+- Modifications: Pure-C++17 cross-campaign AS x GSE178833 4-quadrant MC32 concordance join calculator, Stage 10C AlphaFold Kinome + CellGemma-E4B concordance engine (`tools/afk_cellgemma_concordance.cpp`), pure-C++17 streaming ingestor (`tools/afk_stream_ingest.cpp`), pure-C++17 TDM & MTX-PG washout verifier (`tools/tdm_mtx_exit_verifier.cpp`), FP64 Bayesian HLA-DQA1*05 x free-trough TDM SLOR/EAIR risk calculator, 10-layer Zero-PII & ELF/PDF/SVG/PNG verifier, and :8054 pure-vector concordance SVG/PNG plates.
