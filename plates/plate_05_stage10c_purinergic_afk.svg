@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500"><metadata id="ca-sb942-provenance"><ca-sb942-disclosure statute="Cal. Bus. and Prof. Code 22757.3" provider="bespoke ontology" system="Unlimited-SVG-C++17" version="v1.0.3-iso-california" utc_timestamp="2026-12-09T00:00:00Z" unique_id="bo-sb942-0fae9df3968027a819502673751872e8" body_sha512="0fae9df3968027a819502673751872e80371b388a2694d2557e570731652c7b712bb8d8ec5c9dfed6ec1462a1cddae63fe7ff582c3cc88697c20b64a4cae017e" ai_generated="true"/></metadata>
+
+  <rect x="0" y="0" width="1280" height="500" fill="#ffffff"/>
+  <rect x="0" y="0" width="1280" height="54" fill="#0f3d4c"/>
+  <text x="24" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">Stage 10C (v1.0.6) Empirical Purinergic Collapse &amp; AlphaFold Kinome Concordance (225,113 Human Single Cells)</text>
+
+  <!-- Panel A: Three-Cohort Treg ENTPD1 Collapse -->
+  <rect x="20" y="72" width="396" height="404" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="36" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">A. 10.02x / 8.05x Treg ENTPD1 Collapse</text>
+  <text x="36" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#475569">Mean log1p(CP10K) across 3 primary human cohorts</text>
+  <line x1="80" y1="395" x2="392" y2="395" stroke="#334155" stroke-width="1.5"/>
+  <line x1="80" y1="145" x2="80" y2="395" stroke="#334155" stroke-width="1.5"/>
+  <!-- Y ticks: 0.0 to 0.4 -> height 250px (625 px per unit) -->
+  <text x="72" y="399" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">0.00</text>
+  <text x="72" y="336" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">0.10</text>
+  <text x="72" y="274" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">0.20</text>
+  <text x="72" y="211" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">0.30</text>
+  <text x="72" y="149" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#334155">0.40</text>
+  <line x1="80" y1="332" x2="392" y2="332" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="80" y1="270" x2="392" y2="270" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="80" y1="207" x2="392" y2="207" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+
+  <!-- Bars: Oligo-JIA Treg_SF 0.3459 -> h=216.2; B27- 0.1137 -> h=71.1; Healthy 0.0920 -> h=57.5; B27+ 0.0430 -> h=26.9; AXI 0.0345 -> h=21.6 -->
+  <rect x="96" y="179" width="44" height="216" fill="#0f766e"/>
+  <text x="118" y="173" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f766e">0.3459</text>
+  <text x="118" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#0f172a">Oligo-JIA</text>
+  <text x="118" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">Treg_SF</text>
+  <text x="118" y="439" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">(n=17,425)</text>
+
+  <rect x="156" y="324" width="44" height="71" fill="#64748b"/>
+  <text x="178" y="318" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#475569">0.1137</text>
+  <text x="178" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#0f172a">HLA-B27-</text>
+  <text x="178" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">Uveitis</text>
+  <text x="178" y="439" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">(n=210)</text>
+
+  <rect x="216" y="337" width="44" height="58" fill="#94a3b8"/>
+  <text x="238" y="331" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#475569">0.0920</text>
+  <text x="238" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#0f172a">Healthy</text>
+  <text x="238" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">PBMC</text>
+  <text x="238" y="439" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#475569">(n=1,325)</text>
+
+  <rect x="276" y="368" width="44" height="27" fill="#dc2626"/>
+  <text x="298" y="362" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">0.0430</text>
+  <text x="298" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#b91c1c">HLA-B27+</text>
+  <text x="298" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#b91c1c">Uveitis</text>
+  <text x="298" y="439" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#b91c1c">(n=565)</text>
+
+  <rect x="336" y="373" width="44" height="22" fill="#991b1b"/>
+  <text x="358" y="367" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991b1b">0.0345</text>
+  <text x="358" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#991b1b">AS / AXI</text>
+  <text x="358" y="426" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#991b1b">CITE-seq</text>
+  <text x="358" y="439" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#991b1b">(n=225)</text>
+
+  <rect x="164" y="154" width="236" height="86" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="172" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#991b1b">Three-Node Purinergic Collapse:</text>
+  <text x="172" y="191" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#7f1d1d">1) ENTPD1: -10.02x (AS) / -8.05x (B27+)</text>
+  <text x="172" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#7f1d1d">2) ADORA2A = 0.0000 (AS) | G_ecto = 0.0</text>
+  <text x="172" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#7f1d1d">3) GRK2 = 0.3106 -&gt; S335 (ETD@10=4.91)</text>
+
+  <!-- Panel B: Live EMBL-EBI AlphaFold Kinome ETD@10 Ranking -->
+  <rect x="434" y="72" width="414" height="404" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="450" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">B. Live EMBL-EBI AlphaFold Kinome (196 Sites)</text>
+  <text x="450" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#475569">ETD@10 structural confidence (dashed threshold = 2.0)</text>
+  <line x1="600" y1="145" x2="600" y2="415" stroke="#334155" stroke-width="1.5"/>
+  <line x1="600" y1="415" x2="825" y2="415" stroke="#334155" stroke-width="1.5"/>
+  <!-- Scale: 0..5.5 -> 220px (40px per unit). Threshold 2.0 -> x=680 -->
+  <line x1="680" y1="145" x2="680" y2="415" stroke="#15803d" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="680" y="140" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#15803d">ETD@10=2.0</text>
+
+  <!-- Row 1: ADORA2A S335 (4.91 -> 196.4px) -->
+  <text x="592" y="173" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991b1b">ADORA2A S335</text>
+  <text x="592" y="186" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">(GRK2 p=0.64)</text>
+  <rect x="600" y="159" width="196" height="28" fill="#b91c1c"/>
+  <text x="802" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991b1b">4.91</text>
+
+  <!-- Row 2: MAP3K7 S417 (3.49 -> 139.6px) -->
+  <text x="592" y="218" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">MAP3K7 S417</text>
+  <text x="592" y="231" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">(STK38 p=0.62)</text>
+  <rect x="600" y="204" width="140" height="28" fill="#0f766e"/>
+  <text x="746" y="223" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">3.49</text>
+
+  <!-- Row 3: STAT3 S727 (3.28 -> 131.2px) -->
+  <text x="592" y="263" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">STAT3 S727</text>
+  <text x="592" y="276" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">(MAPK1/3/13)</text>
+  <rect x="600" y="249" width="131" height="28" fill="#0284c7"/>
+  <text x="737" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">3.28</text>
+
+  <!-- Row 4: RIPK1 S320 (2.81 -> 112.4px) -->
+  <text x="592" y="308" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">RIPK1 S320</text>
+  <text x="592" y="321" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">(MAPKAPK2)</text>
+  <rect x="600" y="294" width="112" height="28" fill="#0369a1"/>
+  <text x="718" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">2.81</text>
+
+  <!-- Row 5: ATG16L1 S278 (2.77 -> 110.8px) -->
+  <text x="592" y="353" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">ATG16L1 S278</text>
+  <text x="592" y="366" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">(NEK2/IKBKB)</text>
+  <rect x="600" y="339" width="111" height="28" fill="#2563eb"/>
+  <text x="717" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f3d4c">2.77</text>
+
+  <!-- Row 6: RIPK1 S166 (1.22 -> 48.8px, Abstained) -->
+  <text x="592" y="395" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748b">RIPK1 S166</text>
+  <text x="592" y="408" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#94a3b8">(Very Low Abstain)</text>
+  <rect x="600" y="381" width="49" height="26" fill="#cbd5e1" stroke="#64748b"/>
+  <rect x="653" y="384" width="76" height="19" fill="#f8fafc"/><text x="656" y="398" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748b">1.22 [W=0]</text>
+  <text x="450" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#475569">JAK1 -&gt; STAT3 Y705 flagged OUT_OF_SCOPE_TYROSINE_V1 (W=0.0)</text>
+
+  <!-- Panel C: Intrinsic 3.1-Week MTX-PG Washout & Ocular Retention -->
+  <rect x="866" y="72" width="394" height="404" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="882" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">C. MTX-PG 3.1w Washout &amp; Ocular State</text>
+  <text x="882" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#475569">PMC8450605 decay &amp; FDA BLA 125433 IV Golimumab</text>
+  <line x1="922" y1="395" x2="1232" y2="395" stroke="#334155" stroke-width="1.5"/>
+  <line x1="922" y1="155" x2="922" y2="395" stroke="#334155" stroke-width="1.5"/>
+  <text x="914" y="399" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">0%</text>
+  <text x="914" y="339" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">25%</text>
+  <text x="914" y="279" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">50%</text>
+  <text x="914" y="219" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">75%</text>
+  <text x="914" y="159" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">100%</text>
+  <text x="922" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">0w</text>
+  <text x="984" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">2w</text>
+  <text x="1046" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">4w</text>
+  <text x="1108" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">6w</text>
+  <text x="1170" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">8w</text>
+  <text x="1232" y="413" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#334155">10w</text>
+
+  <!-- 90.43% Ocular retention line -> y = 395 - 0.9043*240 = 178 -->
+  <line x1="922" y1="178" x2="1232" y2="178" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="1226" y="171" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#b91c1c">Ocular Retention: 90.43%</text>
+
+  <!-- Direct stop exponential decay: f(t) = 2^(-t/3.1), x = 922 + t*31, y = 395 - f(t)*240 -->
+  <polyline fill="none" stroke="#0f3d4c" stroke-width="3" points="922,155 953,203 984,242 1015,273 1046,297 1077,316 1108,332 1139,345 1170,355 1201,363 1232,370"/>
+  <circle cx="1046" cy="297" r="4" fill="#0f3d4c"/>
+  <text x="1054" y="293" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0f3d4c">Wk+4: 40.9%</text>
+  <circle cx="1170" cy="355" r="4" fill="#0f3d4c"/>
+  <text x="1170" y="335" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0f3d4c">Wk+8: 16.7%</text>
+
+  <rect x="882" y="428" width="362" height="36" rx="5" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="892" y="444" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#0f3d4c">IV Golimumab (FDA BLA 125433): 1.50 ug/mL = 2.03x AS mean (0.74)</text>
+  <text x="892" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.2" fill="#0f3d4c">Off-MTX Pop-PK: 1.38 ug/mL | Conservative (-25%): 1.125 ug/mL</text>
+</svg>

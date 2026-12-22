@@ -1,0 +1,70 @@
+{
+  "schema": "bespoke-ontology.iso-technical-evidence.v1",
+  "controls_verified": [
+    "ISO/IEC 27001:2022 A.8.12",
+    "ISO/IEC 27001:2022 A.8.24",
+    "ISO/IEC 27001:2022 A.8.28",
+    "ISO/IEC 42001:2023 A.4.4",
+    "ISO/IEC 42001:2023 A.7.5",
+    "IEC 62304 Clause 5.1.7 Minimal-SOUP",
+    "NIST FIPS 205 Hash-Tree Manifest Integrity"
+  ],
+  "nist_fips_180_4_kat_pass": true,
+  "stateless_hash_tree_slhdsa_kat_pass": true,
+  "slhdsa_merkle_root": "14b404cac2ada4fbfd4992374bb002a16f0422edba8c4ea463f7ea0298d2bbf5",
+  "negative_contraband_elf_test_pass": true,
+  "openssh_pqc_99_pq_only": {
+    "file_found": true,
+    "kex_sntrup761_mlkem768_exact": true,
+    "ciphers_chacha20_aes256gcm_exact": true,
+    "macs_hmac_sha512_etm_exact": true,
+    "hostkeys_ed25519_exact": true,
+    "warn_weak_crypto_yes": true,
+    "overall_pass": true
+  },
+  "audited_elf64_binaries": [
+    {
+      "name": "join_as_uveitis_receipts",
+      "arch": "x86_64",
+      "bytes": 392744,
+      "sha256": "55ec8bb246d4b49bb58725b02d48a28c95ae09c9a506cc1f0c0d79334877ae6a",
+      "sha512": "534b62252a2bf6761d3204c447a5f019834ad5b2536b32c333cd417fecb26b866194d87cfdb46a06d62e5732743ae119c6acbcc1331f279c817fe1c99bde48f2",
+      "dt_needed_count": 3,
+      "dt_needed": ["libstdc++.so.6", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 118,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    },
+    {
+      "name": "trough_dqa1_bayes_calc",
+      "arch": "x86_64",
+      "bytes": 248736,
+      "sha256": "b3456f9cf0d113dc4ca658ffba544e28e02a818060c4d5f9a37f834d78c781c6",
+      "sha512": "76e6236c05e5ca41e827ba499f318b3d473f54e0730ca516979b0112443af9e3e51d6b9146e04c500241533d02c9dac4a9c087b234d289d7733e140eaa0f16ef",
+      "dt_needed_count": 4,
+      "dt_needed": ["libstdc++.so.6", "libm.so.6", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 99,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    },
+    {
+      "name": "uveitis_as_svg_plates",
+      "arch": "x86_64",
+      "bytes": 385096,
+      "sha256": "8c26ffe7808b318f3ace4b3fb999b1b29a5736e23b639ff5fe7d28c2beb1117d",
+      "sha512": "5c1e62ad468837a0f308a1a5fad8bee500b81328015431e1b0532a1222c0d4cdfcc988f016378cd2f1b4d2e429cea6b11f5f7309132c4e1840150ab2744dbb22",
+      "dt_needed_count": 4,
+      "dt_needed": ["libz.so.1", "libstdc++.so.6", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 142,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    }
+  ],
+  "overall_status": "PASS"
+}
